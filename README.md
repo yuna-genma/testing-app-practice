@@ -28,4 +28,4 @@ Laravelのテスト機能を使って、ユーザー作成機能のテストコ�
 ## 動作確認
 
 `sail artisan test --filter UserTest` を実行
-<img src="C:\Users\maeyf\OneDrive\画像\スクリーンショット\スクリーンショット 2026-07-25 211635.png" alt="スクリーンショット">
+![alt text](<スクリーンショット 2026-07-25 211635-1.png>)
